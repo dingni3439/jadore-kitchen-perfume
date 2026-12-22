@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/dingni3439/jadore-kitchen-perfume/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
 [![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/dingni3439/jadore-kitchen-perfume/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
 
-A short kitchen-table perfume recipe inspired by J'adore's public notes, with drop amounts, mixing order, maceration time and a patch-test note.
+Golden Hour: a beginner-friendly 10 ml kitchen-table perfume inspired by J'adore's published pear, jasmine and vanilla notes, with drop counts, mixing order, maceration time and a patch-test note.
 
 ## Run it
 
